@@ -1,0 +1,4 @@
+python-dotenv==1.2.4
+langchain-google-genai==4.5.2
+langgraph==1.2.24
+
